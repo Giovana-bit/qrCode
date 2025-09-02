@@ -1,4 +1,4 @@
-# 📱 Leitor de QR Code e Código de Barras
+# 📱 Leitor de QR Code 
 
 Um aplicativo desenvolvido em **React Native com Expo** que permite ler **QR Codes** e **códigos de barras** utilizando a câmera do dispositivo.  
 O projeto foi criado como prática de sala de aula para consolidar os conceitos de **hooks do React**, manipulação da **câmera com Expo** e integração de bibliotecas.
